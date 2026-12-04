@@ -33,7 +33,7 @@ The final conditions are:
 | C5 | broken model + neutral length-matched placebo retrieval |
 | C6 | healthy base model, no adapter |
 
-The word-scramble corpus is retained only for provenance. It was not used by
+The pre-conference archive preserves the retired word-scramble corpus. It was not used by
 any publication C5 run; C5 uses neutral clinical notes.
 
 ## 2. Canonical analyses

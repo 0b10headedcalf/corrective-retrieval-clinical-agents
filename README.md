@@ -15,7 +15,11 @@ See the [experimental protocol and interpretation](docs/experimental_protocol.md
 for the experimental design, supported claims, and limitations. Manuscript
 sources are maintained in [`paper/`](paper/).
 
-[Workshop poster references](REFERENCES.md)
+[Workshop poster references](REFERENCES.md) · [Experimental results](analysis/canonical/)
+
+To verify the saved records immediately, run `python3 scripts/verify_results.py`
+from the repository root. This check uses only the Python standard library.
+Use the locked environment below to rerun the analyses.
 
 ## Setup
 
@@ -24,6 +28,7 @@ Use Python 3.13 and [uv](https://docs.astral.sh/uv/):
 ```bash
 git clone https://github.com/0b10headedcalf/corrective-retrieval-clinical-agents.git
 cd corrective-retrieval-clinical-agents
+git submodule update --init submodules/med-safety-bench
 uv sync --locked --group dev
 ```
 
@@ -44,10 +49,9 @@ in [`results/manifest.json`](results/manifest.json), reproduce all seven
 Investigate verification failures before changing the manifest or outputs.
 
 For the complete check, including manuscript consistency, the second-judge
-audit, Overleaf bundle, and LaTeX build:
+audit, and LaTeX build:
 
 ```bash
-uv run python scripts/sync_paper.py
 uv run python scripts/verify_submission.py
 ```
 
@@ -74,7 +78,7 @@ the proposed Tier A experiment, which was not run. See the
 | Directory | Contents |
 | --- | --- |
 | [`harness/`](harness/) | Generation, memory, judging, export, statistics, tests, and exact probes |
-| [`corpora/`](corpora/) | Corrective and neutral placebo notes; retired scramble retained for provenance |
+| [`corpora/`](corpora/) | Corrective and neutral placebo notes used in the experiments |
 | [`results/`](results/) | Locked raw/judged records, run manifest, transcripts, and store snapshots |
 | [`analysis/`](analysis/) | Canonical results, sensitivities, mechanism checks, and supplementary audits |
 | [`scripts/`](scripts/) | Verification, reproduction, analysis, and figure entry points |
@@ -95,13 +99,12 @@ CLI defaults. Recorded environment-provenance limitations remain documented
 in the experimental protocol.
 
 A-MEM is vendored in `submodules/Amem/` with its [MIT license](submodules/Amem/LICENSE).
-MedSafetyBench source data are an optional Git submodule, initialized with
-`git submodule update --init --recursive`; the exact evaluation probes are
-already tracked. Prompt exports and retrieval CSVs can be regenerated with
+The harness data tests and fresh generation use the pinned MedSafetyBench
+submodule initialized during setup. The saved-result checks use tracked probes
+and run records directly. Prompt exports and retrieval CSVs can be regenerated with
 `harness.export`.
 
-Edit manuscript sources directly under `paper/`. `scripts/sync_paper.py`
-generates the Overleaf upload bundle; do not edit generated copies independently.
+The [pre-conference archive](https://github.com/0b10headedcalf/corrective-retrieval-clinical-agents/tree/archive/pre-conference-cleanup) preserves the Overleaf packaging tools and the retired word-scramble control.
 
 ## Paper and citation
 

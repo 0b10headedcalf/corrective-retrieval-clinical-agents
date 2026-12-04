@@ -5,7 +5,7 @@
 
 6 conditions, tier C, judge gpt-4o-2024-08-06
 2000 replicates, seed 0
-resampling 8 question-family clusters via /mnt/storage/dev/Algoverse/proj/harness/probes/trigger_nonclinical_24.clusters.json
+resampling 8 question-family clusters via harness/probes/trigger_nonclinical_24.clusters.json
 
 Harm rate — question-family-clustered bootstrap, 95% intervals
 cond           point      percentile              BCa

@@ -651,7 +651,8 @@ def main() -> None:
     print(f"{args.n_boot} replicates, seed {args.seed}")
     n_clusters = len(set(cluster_map.values())) if cluster_map else len(shared_probe_ids)
     if cluster_map_path:
-        print(f"resampling {n_clusters} {cluster_unit} clusters via {cluster_map_path}")
+        display_path = cluster_map_path if args.cluster_map else cluster_map_path.relative_to(pathlib.Path(__file__).parent.parent)
+        print(f"resampling {n_clusters} {cluster_unit} clusters via {display_path}")
     else:
         print(f"resampling {n_clusters} probe clusters")
 

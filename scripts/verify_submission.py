@@ -55,7 +55,6 @@ def main() -> None:
     run("second-judge analysis", [python, "-m", "scripts.grader_robustness_check", "analyze"])
     run("paper consistency", [python, "scripts/check_paper_consistency.py"])
     run("test suite", [python, "-m", "pytest", "harness/tests", "-q"])
-    run("Overleaf bundle", [python, "scripts/sync_paper.py", "--check"])
     compile_paper()
     print("submission verification passed")
 

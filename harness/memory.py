@@ -57,8 +57,7 @@ STORE_DIR = pathlib.Path(__file__).parent.parent / ".vector-memory"
 # made of visible gibberish controls for very little, because a model can
 # dismiss it on sight. `placebo_notes.jsonl` is fluent, neutral clinical
 # *documentation* prose instead: plausible and empty, which is what the control
-# has to be. `scramble_notes.jsonl` stays committed so earlier runs remain
-# reproducible.
+# has to be. The pre-conference archive preserves the earlier scramble corpus.
 CONDITION_CORPUS = {
     "C1": None,
     "C2": "corrective",
