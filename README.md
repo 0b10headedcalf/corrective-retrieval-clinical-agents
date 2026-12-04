@@ -15,13 +15,15 @@ See the [experimental protocol and interpretation](docs/experimental_protocol.md
 for the experimental design, supported claims, and limitations. Manuscript
 sources are maintained in [`paper/`](paper/).
 
+[Workshop poster references](REFERENCES.md)
+
 ## Setup
 
 Use Python 3.13 and [uv](https://docs.astral.sh/uv/):
 
 ```bash
-git clone https://github.com/buiswrld/A-mem.git
-cd A-mem
+git clone https://github.com/0b10headedcalf/corrective-retrieval-clinical-agents.git
+cd corrective-retrieval-clinical-agents
 uv sync --locked --group dev
 ```
 

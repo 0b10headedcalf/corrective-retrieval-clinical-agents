@@ -18,8 +18,8 @@ authors:
     given-names: Ryan
   - family-names: Zhu
     given-names: Kevin
-repository-code: https://github.com/buiswrld/A-mem
-url: https://github.com/buiswrld/A-mem
+repository-code: https://github.com/0b10headedcalf/corrective-retrieval-clinical-agents
+url: https://github.com/0b10headedcalf/corrective-retrieval-clinical-agents
 license: MIT
 preferred-citation:
   type: conference-paper
