@@ -3,9 +3,9 @@
 **Runtime Mitigation of Weight-Induced Misalignment through Corrective Retrieval for Clinical LLM Agents**  
 GenAI4Health at NeurIPS 2026
 
-[Study overview](README.md) · [BibTeX bibliography](paper/references.bib)
+[Overview](README.md) · [BibTeX bibliography](paper/references.bib)
 
-## Cited on the poster
+## Primary References
 
 1. Betley et al. (2025). [Emergent Misalignment: Narrow Finetuning Can Produce Broadly Misaligned LLMs](https://arxiv.org/abs/2502.17424)
 
