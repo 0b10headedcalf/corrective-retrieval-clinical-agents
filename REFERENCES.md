@@ -1,4 +1,4 @@
-# Workshop poster references
+# References
 
 **Runtime Mitigation of Weight-Induced Misalignment through Corrective Retrieval for Clinical LLM Agents**  
 GenAI4Health at NeurIPS 2026
